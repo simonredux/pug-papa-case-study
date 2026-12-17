@@ -30,10 +30,3 @@ Built end-to-end using **Claude Code** and deployed on **Vercel**.
 
 - **Core Stack:** JavaScript.
 - **Build Methodology:** Structured as a phased build in Claude Code—separating core state logic, rendering/UI polish, and difficulty tuning into discrete milestones.
-
-```mermaid
-flowchart LR
-    A[Player Input] --> B[Game State & Logic Engine]
-    B --> C[Difficulty & Scoring Rules]
-    C --> D[Canvas / UI Renderer]
-    D --> E[Vercel Edge Hosting]
