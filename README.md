@@ -6,7 +6,7 @@ Zero-to-one product case study, v1 launch tradeoffs, and architecture for Pug Pa
 **Status:** Pre-Launch (Closed Testing Soon) · **[Coming Soon Page →](https://pugpapa.com)**  
 *Note: Production source code is kept in a private repository. This repo documents the product strategy, v1 scope decisions, and system architecture.*
 
-![Gameplay Preview or Title Card](assets/preview.png)
+![Gameplay Preview or Title Card](preview.png)
 
 ---
 
