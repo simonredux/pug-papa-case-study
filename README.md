@@ -12,7 +12,7 @@ Zero-to-one product case study, v1 launch tradeoffs, and architecture for Pug Pa
 
 ## The Problem & Target Player
 - **Target Player:** Children and young adults.
-- **The Hook:** A first-person 3D hedge-maze game for the browser. Two black pugs, Alfie and Archie, have escaped into a maze inspired by Hampton Court in England. You have five minutes to find them, catch them, and walk them out before groundsman Tom locks the gates.
+- **The Hook:** A first-person 3D hedge-maze game for the browser. Two black pugs, Alfie and Archie, have escaped into a maze inspired by Hampton Court in England. You have five minutes to find them, catch them, and walk them out before groundsman Tom locks the gates. The characters will appeal to a younger demographic.
 
 ---
 
@@ -20,15 +20,15 @@ Zero-to-one product case study, v1 launch tradeoffs, and architecture for Pug Pa
 To get a playable, high-craft v1 into user testing quickly, I made deliberate cuts around platform and feature scope:
 
 - **Desktop-First Launch (Mobile Deferred):** Focused v1 exclusively on desktop browser controls and viewport ergonomics rather than compromising gameplay with rushed mobile touch controls. Mobile optimization is scoped for v2 post-testing.
-- **Zero-Friction Entry:** `[e.g., Cut user accounts and authentication for v1 so testers can jump straight into gameplay in under 3 seconds.]`
-- **Core Loop Over Meta-Progression:** `[e.g., Prioritized tight difficulty pacing and replayability over global leaderboards or unlockables.]`
+- **Zero-Friction Entry:** No download or payment required. A simple browser-first experience.
+- **Core Loop Over Meta-Progression:** v1 is quite robust. Additional version may include additional characters but the core of the gameplay experience will not change drastically.
 
 ---
 
 ## Architecture & AI Build Workflow
 Built end-to-end using **Claude Code** and deployed on **Vercel**.
 
-- **Core Stack:** `[Add your languages/frameworks here—e.g., HTML5 Canvas, TypeScript, Vanilla JS, CSS]`
+- **Core Stack:** JavaScript.
 - **Build Methodology:** Structured as a phased build in Claude Code—separating core state logic, rendering/UI polish, and difficulty tuning into discrete milestones.
 
 ```mermaid
