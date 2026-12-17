@@ -1,7 +1,7 @@
 # pug-papa-case-study
 Zero-to-one product case study, v1 launch tradeoffs, and architecture for Pug Papa.
 
-# [Game Name] — Product Case Study
+# Pug Papa — Product Case Study
 
 **Status:** Pre-Launch (Closed Testing Soon) · **[Coming Soon Page →](https://pugpapa.com)**  
 *Note: Production source code is kept in a private repository. This repo documents the product strategy, v1 scope decisions, and system architecture.*
@@ -11,8 +11,8 @@ Zero-to-one product case study, v1 launch tradeoffs, and architecture for Pug Pa
 ---
 
 ## The Problem & Target Player
-- **Target Player:** `[Children and young adults]`
-- **The Hook:** `[A first-person 3D hedge-maze game for the browser. Two black pugs, Alfie and Archie, have escaped into a maze inspired by Hampton Court in England. You have five minutes to find them, catch them, and walk them out before groundsman Tom locks the gates.]`
+- **Target Player:** Children and young adults.
+- **The Hook:** A first-person 3D hedge-maze game for the browser. Two black pugs, Alfie and Archie, have escaped into a maze inspired by Hampton Court in England. You have five minutes to find them, catch them, and walk them out before groundsman Tom locks the gates.
 
 ---
 
