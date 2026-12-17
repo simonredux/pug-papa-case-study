@@ -30,3 +30,11 @@ Built end-to-end using **Claude Code** and deployed on **Vercel**.
 
 - **Core Stack:** JavaScript.
 - **Build Methodology:** Structured as a phased build in Claude Code—separating core state logic, rendering/UI polish, and difficulty tuning into discrete milestones.
+
+---
+
+## Validation & Next Milestones
+
+- **Current Phase:** Pre-launch polish and instrumentation ahead of initial player testing.
+- **What I'm Testing For:** Game completion and any difficulty drop-off points.
+- **Next on Roadmap:** Incorporate tester feedback, tune balance, and scope mobile and tablet build.
