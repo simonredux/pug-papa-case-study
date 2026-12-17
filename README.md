@@ -21,7 +21,7 @@ To get a playable, high-craft v1 into user testing quickly, I made deliberate cu
 
 - **Desktop-First Launch (Mobile Deferred):** Focused v1 exclusively on desktop browser controls and viewport ergonomics rather than compromising gameplay with rushed mobile touch controls. Mobile optimization is scoped for v2 post-testing.
 - **Zero-Friction Entry:** No download or payment required. A simple browser-first experience.
-- **Core Loop Over Meta-Progression:** v1 is quite robust. Additional version may include additional characters but the core of the gameplay experience will not change drastically.
+- **Core Loop Over Meta-Progression:** v1 is already robust and highly playable. Additional versions may include additional characters and some more engaging functionality but the core of the gameplay experience will not change drastically.
 
 ---
 
