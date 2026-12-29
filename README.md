@@ -3,7 +3,7 @@ Zero-to-one product case study, v1 launch tradeoffs, and architecture for Pug Pa
 
 # Pug Papa — Product Case Study
 
-**Status:** Pre-Launch (Closed Testing Soon) · **[Coming Soon Page →](https://pugpapa.com)**  
+**Status:** Game Launched (December 26, 2026) · **[Pug Papa: a free hedge maze game with two runaway pugs](https://pugpapa.com)**  
 *Note: Production source code is kept in a private repository. This repo documents the product strategy, v1 scope decisions, and system architecture.*
 
 ![Gameplay Preview or Title Card](preview.png)
@@ -35,6 +35,6 @@ Built end-to-end using **Claude Code** and deployed on **Vercel**.
 
 ## Validation & Next Milestones
 
-- **Current Phase:** Pre-launch polish and instrumentation ahead of initial player testing.
+- **Current Phase:** V1 of the game is launched with character polish and instrumentation underway.
 - **What I'm Testing For:** Game completion and any difficulty drop-off points.
-- **Next on Roadmap:** Incorporate tester feedback, tune balance, and scope mobile and tablet build.
+- **Next on Roadmap:** Incorporate tester feedback, tune balance, and scope mobile and tablet versions.
